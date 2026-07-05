@@ -1,0 +1,5 @@
+com\todo\model\Todo.class
+com\todo\repository\TodoRepository.class
+com\todo\controller\TodoController.class
+com\todo\TodoApplication.class
+com\todo\service\TodoService.class
